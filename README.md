@@ -49,8 +49,8 @@ technical_background:
   ]
   
 currently_learning: ["Python, Bash, Powershell, Detection as Code (DaC), Linux, Kubernetes, Splunk, Yara,"]
-2026 Goals: ["Create Projects and learn at least 5-10 new Cybersecurity Tools."]
-hobbies: ["Gaming", "3D printing", "Building PC's", "Cyber projects", "Hackthebox", "Tryhackme"]
+2027 Goals: ["Create Projects and learn at least 5-10 new Cybersecurity Tools."]
+hobbies: ["SANS certfications", "3D printing", "Building PC's", "Cyber projects", "Hackthebox", "Tryhackme"]
 ```
 
 ## 🔬 Cybersecurity Projects
