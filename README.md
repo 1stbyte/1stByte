@@ -20,28 +20,28 @@
 ```yaml
 name: Jamela Worthy
 located_in: Cleveland, Ohio
-current_job: Cybersecurtiy Analyst
+current_job: Cybersecurity Analyst
 education:
   [
     "Western Governors University",
-    "Bachelor's Degree in Cybersecuirty & Information Assurance May 2025 - May 2027",
+    "Bachelor's Degree in Cybersecurity & Information Assurance May 2025 - May 2027",
     "Cuyahoga Community College",
-    "Associate in Information Tachnology Aug 2014 - May 2016",
+    "Associate in Information Technology Aug 2014 - May 2016",
   ]
 company: Fortune 500 Company
 
 fields_of_interests:
   [
-    "Threat Detection,
+    "Threat Detection",
     "Threat Intelligence",
     "Malware Analysis",
-    "Security Engineering,
+    "Security Engineering",
     "Incident Response",
     "Digital Forensics",
   ]
 technical_background:
   [
-    "Threat Detection & KQL Hunting (Microsoft Defender)"
+    "Threat Detection & KQL Hunting (Microsoft Defender)",
     "SOC Analyst Skill Building & Detection Engineering",
     "Endpoint Telemetry Investigation & MITRE ATT&CK Mapping",
     "Cybersecurity Homelab Projects (Elastic Stack, Entra ID)",
@@ -52,6 +52,22 @@ currently_learning: ["Python, Bash, Powershell, Detection as Code (DaC), Linux, 
 2026 Goals: ["Create Projects and learn at least 5-10 new Cybersecurity Tools."]
 hobbies: ["Gaming", "3D printing", "Building PC's", "Cyber projects", "Hackthebox", "Tryhackme"]
 ```
+
+## 🔬 Cybersecurity Projects
+
+### [FLARE-VM & REMnux | Malware Analysis Lab](https://github.com/1stByte/flarevm-remnux-malware-analysis-lab)
+
+Isolated Windows and Linux malware analysis environment on VMware Workstation, with a segmented network, snapshot recovery and a repeatable analysis workflow.
+
+`FLARE-VM` `REMnux` `VMware` `Malware Analysis` `DFIR`
+
+### [Microsoft Defender XDR | Endpoint Security Lab](https://github.com/1stByte/microsoft-defender-xdr-endpoint-lab)
+
+Windows 11 endpoints onboarded to Defender for Endpoint for alert triage, EICAR detection validation, device timeline investigations and KQL threat hunting.
+
+`Defender XDR` `KQL` `Advanced Hunting` `EDR` `Incident Response`
+
+---
 
 <h3 align="center">🛠 Security & Detection Tools</h3>
 
